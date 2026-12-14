@@ -14,3 +14,5 @@ If the launcher has not discovered an update, open the release page and download
 ## Status
 
 Currently in Alpha development.
+
+Alpha 118 is a tester preview containing Companion 54, focused on shader-compatible Fullbright and chat history formatting. In-game verification is still pending.
